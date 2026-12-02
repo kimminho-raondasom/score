@@ -1,13 +1,13 @@
 // score Service Worker — 오프라인 캐싱 (2026-09-22)
-const CACHE_NAME = 'score-v4';
+const CACHE_NAME = 'score-v5';  // 2026-12-02: score.raondasom.com 루트 서빙으로 경로 변경
 const ASSETS = [
-  '/score/',
-  '/score/index.html',
-  '/score/data/score_data.js',
-  '/score/terms.html',
-  '/score/privacy.html',
-  '/score/404.html',
-  '/score/manifest.json',
+  '/',
+  '/index.html',
+  '/data/score_data.js',
+  '/terms.html',
+  '/privacy.html',
+  '/404.html',
+  '/manifest.json',
   'https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@100;300;400;500;700&family=Outfit:wght@100;300;400;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap',
   'https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&display=swap',
 ];
@@ -42,9 +42,9 @@ self.addEventListener('fetch', (e) => {
 
   const pathname = reqUrl.pathname;
   const isAppResource =
-    pathname === '/score/' ||
-    pathname === '/score/index.html' ||
-    pathname.endsWith('/score/data/score_data.js');
+    pathname === '/' ||
+    pathname === '/index.html' ||
+    pathname.endsWith('/data/score_data.js');
 
   if (isAppResource) {
     e.respondWith(
