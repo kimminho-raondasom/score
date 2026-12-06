@@ -333,126 +333,26 @@ const MOVIES_DATABASE = [
 
 // UPCOMING_MOVIES_DATABASE
 const UPCOMING_MOVIES_DATABASE = [
-  // ── KOBIS(영진위) API 자동 수집 (2026-11-30 00:01 KST, 실행 시점 기준 1개월 이내) ──
+  // ── KOBIS(영진위) API 자동 수집 (2026-12-07 00:01 KST, 실행 시점 기준 1개월 이내) ──
   {
-    id: "upcoming_20265954", title: "왼손 피아니스트", director: "김승주",
-    cast: ["정영숙", "주우"],
-    releaseDate: "2026-11-30", genre: ["드라마"],
+    id: "upcoming_20268126", title: "청어", director: "이상훈",
+    cast: ["지승현", "채사운", "오지호"],
+    releaseDate: "2026-12-09", genre: ["액션", "드라마"],
     openingSeats: "", openingDayScore: "", openingWeekScore: "",
     finalScore: "", vodSales: "", svodOtt: "",
-    posterUrl: "https://image.tmdb.org/t/p/w300/1v8BTkhIjaXwNBLXy32rPku42uv.jpg",
+    posterUrl: "https://image.tmdb.org/t/p/w300/xBHo4tgik9U6zozNUOj7SDfQJzV.jpg",
     isRevealed: false,
-    overview: "촉망받던 피아니스트 이훈은 미국에서 박사과정을 밟던 중 갑작스러운 뇌졸중으로 쓰러진다. 오른손의 마비로 피아니스트로서의 꿈과 평범한 일상마저 모든게 무너지는 듯 했지만 어린 시절 피아노 스승인 전영혜 선생님을 통해 왼손만을 이용한 피아노 연주가 가능하다는 사실을 알게 되고, 다시 희망을 품는다. 어머니 풍옥희의 기도와 헌신적인 도움 속에서, 이훈은 절망을 딛고 왼손만으로 다시 자신만의 연주를 시작한다."
+    overview: "남들이 꺼리는 일을 대신 해주며 사는 양아치 광수. 절름발이라는 이유로 세상이 등을 돌리자, 그는 먼저 세상을 버렸다. 그런 그에게 어느 날, 말 못 하는 여자 연정이 빨대 꽂힌 요구르트를 건넨다. 아무것도 바라지 않는 그 친절에 단단하던 벽이 흔들리기 시작한다. 하지만 조직의 이권 다툼은 거세지고, 쓰고 버려지는 존재에 불과했던 광수는 선택의 기로에 선다. 모른 척하면 그만인 일 그러나 끝내 발이 움직인다. 목에 걸린 가시처럼, 뱉지도 삼키지도 못한 채 짓밟히는 것이 익숙했던 남자가 처음으로 지키고 싶은 것이 생겼다."
   },
   {
-    id: "upcoming_20268524", title: "베헤모스! ", director: "토니 길로이",
-    cast: ["페드로 파스칼", "올리비아 와일드", "에바 빅터"],
-    releaseDate: "2026-12-02", genre: ["드라마"],
-    openingSeats: "", openingDayScore: "", openingWeekScore: "",
-    finalScore: "", vodSales: "", svodOtt: "",
-    posterUrl: "https://image.tmdb.org/t/p/w300/2PNzqkepAbSOmFYidPpkCWLvWL8.jpg",
-    isRevealed: false,
-    overview: "20년간 교향악단에서 연주해 온 천재 첼리스트 ‘알렉스’. 오랜 타지 생활을 정리하고 고향 로스앤젤레스로 돌아온 그는 아직 공개되지 않은 할리우드 영화 프로젝트 ‘베헤모스!’의 음악 녹음에 합류한다. 연주가 시작되는 순간, 수면 아래 묻어둔 과거와 풀리지 않은 의문들이 걷잡을 수 없이 밀려나오며 그의 삶을 송두리째 뒤흔드는데…"
-  },
-  {
-    id: "upcoming_20268521", title: "레이 건", director: "브래드 버드",
-    cast: ["샘 록웰", "스칼렛 요한슨", "톰 웨이츠"],
-    releaseDate: "2026-12-02", genre: ["애니메이션", "코미디", "스릴러", "미스터리", "판타지", "SF"],
-    openingSeats: "", openingDayScore: "", openingWeekScore: "",
-    finalScore: "", vodSales: "", svodOtt: "",
-    posterUrl: "https://image.tmdb.org/t/p/w300/cYnxwYJjtHp1wPUlQncGElz47PO.jpg",
-    isRevealed: false,
-    overview: "1939년을 배경으로 한 대체 미래의 거대 도시 메트로피아. 기계와 로봇이 탐정업을 주도하는 시대에 보기 드문 인간 사립탐정 레이 건은 외계인 조수 아이라와 함께 인기 스타 비너스 노바가 얽힌 의문의 살인 사건을 파헤친다."
-  },
-  {
-    id: "upcoming_20268363", title: "패러렐 테일즈: 데칼로그", director: "아쉬가르 파라디",
-    cast: ["이자벨 위페르", "비르지니 에피라", "뱅상 카셀"],
-    releaseDate: "2026-12-02", genre: ["드라마"],
-    openingSeats: "", openingDayScore: "", openingWeekScore: "",
-    finalScore: "", vodSales: "", svodOtt: "",
-    posterUrl: "https://image.tmdb.org/t/p/w300/2piO8xynLPRT5uBnPNHqsnFfqz2.jpg",
-    isRevealed: false,
-    overview: "실비의 가정부로 일하게 된 아담은 실비가 완성하지 못하고 버린 소설에 매료된다. 소설의 엔딩을 읽고 싶은 아담은 직접 엔딩을 만들어 가는데..."
-  },
-  {
-    id: "upcoming_20264836", title: "머지않아, 이별입니다", director: "미키 타카히로",
-    cast: ["하마베 미나미", "메구로 렌"],
-    releaseDate: "2026-12-02", genre: ["드라마"],
-    openingSeats: "", openingDayScore: "", openingWeekScore: "",
-    finalScore: "", vodSales: "", svodOtt: "",
-    posterUrl: "https://image.tmdb.org/t/p/w300/pTQCl0um7a9FzaJLwrfsXoGbh2j.jpg",
-    isRevealed: false,
-    overview: "오늘도 불합격 통보를 받은 취준생 미소라는 조문을 간 장례식장에서 한 임산부와 눈이 마주친다. 영혼이 보이는 것을 감추고 살아온 미소라는 한눈에 그녀가 이 세상 사람이 아님을 눈치챘지만 두고 온 물건을 찾아 달라는 거절 할 수 없는 부탁을 받게 된다. 미소라는 식을 준비 중인 장례 플래너 레이지에게 차마 고인의 부탁이라는 것을 밝히지 못한 채 어렵게 말을 전한다. 그러나 미소라의 특별함을 단번에 알아본 레이지는 고인의 못다 한 이야기를 들어줄 유일한 적임자로 그녀를 스카우트한다. 영혼을 보는 신입 장례 플래너 미소라와 베테랑 선배 레이지는 떠나는 이들과 남겨진 사람들의 마음에 매듭을 지어주는 가장 특별하고 아름다운 이별을 준비하게 되는데…"
-  },
-  {
-    id: "upcoming_20265720", title: "고래의 바다", director: "이정준",
+    id: "upcoming_20268451", title: "유 캔 씨 에브리씽", director: "네이선 필더",
     cast: [],
-    releaseDate: "2026-12-02", genre: ["다큐멘터리"],
+    releaseDate: "2026-12-09", genre: ["다큐멘터리"],
     openingSeats: "", openingDayScore: "", openingWeekScore: "",
     finalScore: "", vodSales: "", svodOtt: "",
-    posterUrl: "https://image.tmdb.org/t/p/w300/f7Fr6BEfvhdeCqKyK0CwSCor5qm.jpg",
+    posterUrl: "https://image.tmdb.org/t/p/w300/9Qd6XmchupY6LCnxACo539JOTip.jpg",
     isRevealed: false,
-    overview: "사라진 귀신고래의 사체 앞에서 던진 물음을 안고 제주로 향한 다큐멘터리스트 이정준. 10여 년 동안 남방큰돌고래들의 곁을 지키며 그들의 진짜 이웃이 된다. 하지만 삶의 터전이어야 할 바다가 위태로운 덫으로 변해가고, 온몸에 낚싯줄에 얽힌 어린 돌고래를 마주한다. 카메라를 내려놓고 차가운 바닷속으로 뛰어든 10년의 기록자, 우리는 과연 이 바다의 다정한 이웃으로 남을 수 있을까?"
-  },
-  {
-    id: "upcoming_20266762", title: "완벽한 초대", director: "올리비아 와일드",
-    cast: ["세스 로건", "올리비아 와일드", "페넬로페 크루즈"],
-    releaseDate: "2026-12-02", genre: ["코미디", "드라마"],
-    openingSeats: "", openingDayScore: "", openingWeekScore: "",
-    finalScore: "", vodSales: "", svodOtt: "",
-    posterUrl: "https://image.tmdb.org/t/p/w300/ijAmyoALwXsz4Rbd5YIK5hM6ROn.jpg",
-    isRevealed: false,
-    overview: "대화 없는 결혼 생활에 무뎌진 부부 ‘앤젤라’와 ‘조’. 어느 날 윗집 커플 ‘피냐’와 ‘호크’가 흘려보낸 수상한 소음이 이들 사이에 흐르던 침묵을 깨운다. 궁금증을 참을 수 없는 ‘앤젤라’와 불만을 숨길 수 없는 ‘조’는 이런저런 핑계로 윗집 커플을 저녁 식사에 초대한다. 그러나 평범함을 거부한 대화가 오가면서 인생 최대의 아찔한 순간이 펼쳐지는데… 끝나기 직전의 우리, 선 넘어버린 그들. “마지막으로 […]한 게 언제예요?”"
-  },
-  {
-    id: "upcoming_20268154", title: "러브 와이파이 궁", director: "사석춘",
-    cast: ["영훈", "이루다", "김동준"],
-    releaseDate: "2026-12-02", genre: ["멜로/로맨스", "코미디", "판타지"],
-    openingSeats: "", openingDayScore: "", openingWeekScore: "",
-    finalScore: "", vodSales: "", svodOtt: "",
-    posterUrl: "https://image.tmdb.org/t/p/w300/6PatzGpxgk8uB4feFeBBugICt9Q.jpg",
-    isRevealed: false,
-    overview: "모태솔로 웹툰 작가 '태풍'. 어느 날 집에 뚝 떨어진 나전농을 통해 200년 전 조선시대 궁녀 '소향'과 스마트폰으로 연결되는 기적같은 일이 벌어진다! 얼떨결에 후궁이 되고픈 소향의 연애코칭을 하게 된 그는 책으로 배운 연애 방법을 화면너머의 소향에게 알려주기 시작한다. 태풍의 서포트에 힘입어 소향은 조선의 냉철한 국왕 '이휘'에게 대담하게 다가가고 철벽같던 이휘는 예측불허한 소향의 매력에 점점 마음을 열기 시작한다. 하지만 그녀의 연애 코칭을 할수록, 태풍의 마음 속에는 묘한 감정이 싹트기 시작하는데..."
-  },
-  {
-    id: "upcoming_20267586", title: "뉘른베르크", director: "제임스 밴더빌트",
-    cast: ["라미 말렉", "러셀 크로우"],
-    releaseDate: "2026-12-02", genre: ["드라마", "스릴러"],
-    openingSeats: "", openingDayScore: "", openingWeekScore: "",
-    finalScore: "", vodSales: "", svodOtt: "",
-    posterUrl: "https://image.tmdb.org/t/p/w300/4XrWoXmU0uiZyFugItApkHh4htD.jpg",
-    isRevealed: false,
-    overview: "제2차 세계대전 종전 직후인 1945년, 나치 전범들을 단죄하기 위한 사상 초유의 국제군사재판이 독일 뉘른베르크에서 개최된다. 재판에 앞서 미 육군 군의관이자 정신과의사인 더글러스 켈리 소령은 피고인들이 재판을 받을 정신적 능력이 있는지 평가하고, 그들이 저지른 악행의 근원을 파악하라는 임무를 부여받는다. 켈리 소령은 나치 서열 2위이자 히틀러의 후계자였던 헤르만 괴링과 마주하고, 일대일 면담을 거듭하며 치열한 심리전을 펼치게 된다. 괴링은 뛰어난 달변과 카리스마로 켈리를 심리적으로 흔들려 하고, 켈리는 괴물 같은 악인이 특별한 광신자가 아닌 지극히 평범한 인간 내면의 뒤틀린 욕망에서 비롯되었다는 서늘한 진실에 다가선다. 한편 미국 수석 검사 로버트 H. 잭슨은 인류 역사상 가장 중요한 법정 투쟁을 준비하는데… 정의와 악의 경계, 인간 본성의 심연을 마주한 두 남자의 팽팽한 지적 대결이 펼쳐진다."
-  },
-  {
-    id: "upcoming_20268441", title: "극장판 짱구는 못말려: 기기괴괴! 나의 요괴 바캉스", director: "와타나베 마사키",
-    cast: ["박영남", "소연", "김환진"],
-    releaseDate: "2026-12-03", genre: ["애니메이션"],
-    openingSeats: "", openingDayScore: "", openingWeekScore: "",
-    finalScore: "", vodSales: "", svodOtt: "",
-    posterUrl: "https://image.tmdb.org/t/p/w300/dwckQ3MRINSYzP9BAGLqy67rB2Q.jpg",
-    isRevealed: false,
-    overview: "전국 각지에서 기묘한 현상이 목격되며 세상이 떠들썩한 가운데, 방학을 맞은 짱구 가족은 아빠의 고향, 친할아버지 집으로 휴가를 떠난다. 그런데 시골집에서의 둘째 날 아침, 집안 곳곳에서 수상한 초대장이 발견된다. ‘여름방학 마을에서는 초코비 무한 리필, 수박 공짜’ 초코비 무한 리필에 대흥분한 짱구는 엄마, 아빠, 짱아, 흰둥이와 함께 깊은 산속의 여름방학 마을을 찾아간다. 하지만 이곳은 인간의 출입이 금지된 ‘요괴 나라’로 통하는 입구! 치안 유지대 가파라파에게 인간이라는 사실을 들킨 엄마 봉미선과 아빠 신영식은 엉덩이 구슬을 뺏겨 요괴가 되어버린다. 그리고 짱구와 짱아마저 요괴가 될 위기에 놓이는데! 요괴로 변해 인간의 기억을 서서히 잃어가는 엄마, 아빠! 짱구는 엄마, 아빠의 엉덩이 구슬을 되찾고 무사히 집으로 돌아갈 수 있을까?!"
-  },
-  {
-    id: "upcoming_20267848", title: "아기상어 크리스마스 스페셜: 산타 선발 대회", director: "변희선",
-    cast: ["강은애", "정재헌", "전태열"],
-    releaseDate: "2026-12-05", genre: ["애니메이션"],
-    openingSeats: "", openingDayScore: "", openingWeekScore: "",
-    finalScore: "", vodSales: "", svodOtt: "",
-    posterUrl: "https://image.tmdb.org/t/p/w300/v4ooi34gtZuFywI4O6hk41PfTKu.jpg",
-    isRevealed: false,
-    overview: "크리스마스를 앞두고 바닷속 산타 선발 대회가 열렸어요. 친구와 선물을 나누고 싶은 아기상어. 친구의 선물을 훔치고 싶은 도둑아기상어 친구와 매일 함께하고 싶은 윌리엄. 저마다의 크리스마스를 꿈꾸며 산타에 도전하고 굴뚝 통과하기, 빠르게 선물 배달하기. 그리고 아무도 예상치 못한 마지막 미션이 펼쳐지는데… 크리스마스의 기적을 가져올 올해의 산타는 누가 될까요? 🎅 “선물을 주는 설렘은 산타만 아는 비밀이야 🎁”"
-  },
-  {
-    id: "upcoming_20268404", title: "내 인생을 망친 제인 오스틴", director: "로라 피아니",
-    cast: ["카밀 러더퍼드", "파블로 폴리"],
-    releaseDate: "2026-12-09", genre: ["멜로/로맨스", "드라마", "코미디"],
-    openingSeats: "", openingDayScore: "", openingWeekScore: "",
-    finalScore: "", vodSales: "", svodOtt: "",
-    posterUrl: "https://image.tmdb.org/t/p/w300/80ciWppfDyzLBKMZJC1M2kkwtwK.jpg",
-    isRevealed: false,
-    overview: "프랑스 파리의 ‘셰익스피어 앤 컴퍼니‘에서 일하며 제인 오스틴 소설 같은 사랑을 꿈꾸는 작가 지망생 ‘아가트‘ 문제는 연애도 소설도 끝까지 가본 적이 없다는 것! 어느 날, 미완성 원고로 영국의 ‘제인 오스틴 레지던시‘에 초대되고 10년 지기 절친 ‘펠릭스’와 까칠한 영국 남자 ‘올리버’까지 얽히며 멈춰 있던 그녀의 마음도 조금씩 움직이기 시작하는데…"
+    overview: "실리콘밸리의 혁신적인 기업가에서 전 세계를 속인 희대의 사기꾼으로 전락한 엘리자베스 홈즈가 교도소 입소를 34일 앞두고 다큐멘터리 제작진을 집으로 초대하면서 시작된 3년간의 기록을 담은 다큐멘터리"
   },
   {
     id: "upcoming_20268502", title: "클리프 부스의 더 뻔뻔한 모험", director: "데이빗 핀처",
@@ -475,24 +375,24 @@ const UPCOMING_MOVIES_DATABASE = [
     overview: "산타 할아버지의 훌륭한 조수가 되고 싶었던 꼬마 선물 요정 ‘요요’! 그러나 이제, ‘산타 작업장’을 운영하는 것이 요정이 아닌 로봇들이라는 사실에 실망하고 만다. 실망도 잠시, 최선을 다해 크리스마스를 준비하던 그 순간 비상 알람과 함께 모든 시스템이 정지하고 마는데! 당장 산타를 이곳에 데려오지 않으면 모든 선물을 엉망으로 만들겠다는 악당 해커 ‘스크루지’의 경고! 꼬마 요정 ‘요요’는 아기 루돌프 ‘비스킷’과 함께 사라진 산타 할아버지를 찾아 떠나게 되는데…"
   },
   {
-    id: "upcoming_20268126", title: "청어", director: "이상훈",
-    cast: ["지승현", "채사운", "오지호"],
-    releaseDate: "2026-12-09", genre: ["액션", "드라마"],
+    id: "upcoming_20268404", title: "내 인생을 망친 제인 오스틴", director: "로라 피아니",
+    cast: ["카밀 러더퍼드", "파블로 폴리"],
+    releaseDate: "2026-12-09", genre: ["멜로/로맨스", "드라마", "코미디"],
     openingSeats: "", openingDayScore: "", openingWeekScore: "",
     finalScore: "", vodSales: "", svodOtt: "",
-    posterUrl: "https://image.tmdb.org/t/p/w300/xBHo4tgik9U6zozNUOj7SDfQJzV.jpg",
+    posterUrl: "https://image.tmdb.org/t/p/w300/80ciWppfDyzLBKMZJC1M2kkwtwK.jpg",
     isRevealed: false,
-    overview: "남들이 꺼리는 일을 대신 해주며 사는 양아치 광수. 절름발이라는 이유로 세상이 등을 돌리자, 그는 먼저 세상을 버렸다. 그런 그에게 어느 날, 말 못 하는 여자 연정이 빨대 꽂힌 요구르트를 건넨다. 아무것도 바라지 않는 그 친절에 단단하던 벽이 흔들리기 시작한다. 하지만 조직의 이권 다툼은 거세지고, 쓰고 버려지는 존재에 불과했던 광수는 선택의 기로에 선다. 모른 척하면 그만인 일 그러나 끝내 발이 움직인다. 목에 걸린 가시처럼, 뱉지도 삼키지도 못한 채 짓밟히는 것이 익숙했던 남자가 처음으로 지키고 싶은 것이 생겼다."
+    overview: "프랑스 파리의 ‘셰익스피어 앤 컴퍼니‘에서 일하며 제인 오스틴 소설 같은 사랑을 꿈꾸는 작가 지망생 ‘아가트‘ 문제는 연애도 소설도 끝까지 가본 적이 없다는 것! 어느 날, 미완성 원고로 영국의 ‘제인 오스틴 레지던시‘에 초대되고 10년 지기 절친 ‘펠릭스’와 까칠한 영국 남자 ‘올리버’까지 얽히며 멈춰 있던 그녀의 마음도 조금씩 움직이기 시작하는데…"
   },
   {
-    id: "upcoming_20262701", title: "듄: 파트 3", director: "드니 빌뇌브",
-    cast: ["티모시 샬라메", "젠데이아 콜먼", "제이슨 모모아"],
-    releaseDate: "2026-12-16", genre: ["액션"],
+    id: "upcoming_20250808", title: "어벤져스: 둠스데이", director: "안소니 루소",
+    cast: ["로버트 다우니 주니어", "크리스 에반스", "크리스 헴스워스"],
+    releaseDate: "2026-12-16", genre: ["액션", "어드벤처", "SF"],
     openingSeats: "", openingDayScore: "", openingWeekScore: "",
     finalScore: "", vodSales: "", svodOtt: "",
-    posterUrl: "https://image.tmdb.org/t/p/w300/9gbBQGNb9q5HEEbU69uyxcwR1r.jpg",
+    posterUrl: "https://image.tmdb.org/t/p/w300/mD8CgHNL2T3jRyUJcHnRqUCrW1l.jpg",
     isRevealed: false,
-    overview: "절대 권력을 상속받은 폴이 피할 수 없는 운명을 선택하며 마주하게 되는 거대한 전쟁과 갈등을 그린 액션 블록버스터"
+    overview: "천재 과학자 빅터에서 세상을 위협하는 절대적 존재로 거듭난 닥터 둠. 신의 경지에 오른 그의 등장과 함께 둠의 시대가 열리고 전 세계는 사상 초유의 위기에 직면한다. 닥터 둠에 맞서기 위해 서로 다른 세계의 히어로들이 새로운 어벤져스로 다시 뭉치고 마침내 모두의 운명을 건 피할 수 없는 전쟁의 서막이 오르는데…"
   },
   {
     id: "upcoming_20265201", title: "마우스", director: "켈리 오설리반",
@@ -505,6 +405,26 @@ const UPCOMING_MOVIES_DATABASE = [
     overview: "현실로 돌아가기 전 마지막 모험을 위해 태국의 '악마의 입' 동굴을 찾은 다섯 친구. 그러나 그들은 곧 물속에서 자신들을 노리는 무언가가 있다는 사실을 알게 된다. 빠르고, 조용하며, 치명적인 존재. 숨 막히는 어둠 속에서 신뢰는 흔들리고 공포는 퍼져 나간다. 그리고 한 번의 잘못된 선택은 곧 목숨을 건 생존 싸움으로 이어진다."
   },
   {
+    id: "upcoming_20262701", title: "듄: 파트 3", director: "드니 빌뇌브",
+    cast: ["티모시 샬라메", "젠데이아 콜먼", "제이슨 모모아"],
+    releaseDate: "2026-12-16", genre: ["액션"],
+    openingSeats: "", openingDayScore: "", openingWeekScore: "",
+    finalScore: "", vodSales: "", svodOtt: "",
+    posterUrl: "https://image.tmdb.org/t/p/w300/9gbBQGNb9q5HEEbU69uyxcwR1r.jpg",
+    isRevealed: false,
+    overview: "절대 권력을 상속받은 폴이 피할 수 없는 운명을 선택하며 마주하게 되는 거대한 전쟁과 갈등을 그린 액션 블록버스터"
+  },
+  {
+    id: "upcoming_20259280", title: "지우러 가는 길", director: "유재인",
+    cast: ["심수빈", "이지원", "장선"],
+    releaseDate: "2026-12-23", genre: ["드라마"],
+    openingSeats: "", openingDayScore: "", openingWeekScore: "",
+    finalScore: "", vodSales: "", svodOtt: "",
+    posterUrl: "https://image.tmdb.org/t/p/w300/AYcXYulGwfrp1uY2zxP7KXwL8q.jpg",
+    isRevealed: false,
+    overview: "담임선생님과 비밀 연애, 그리고 임신. 잠적해버린 선생님을 되찾기 위해 여고생 윤지는 임신중단을 결심한다. 불법 낙태약을 구매하기 위해 윤지는 학교를 떠나고, 경선은 모아둔 돈이 사라진 걸 알고 윤지의 뒤를 쫓는다."
+  },
+  {
     id: "upcoming_20249832", title: "미망교실", director: "서은영",
     cast: ["박종환", "한해인", "권용근"],
     releaseDate: "2026-12-23", genre: ["미스터리", "드라마"],
@@ -513,6 +433,66 @@ const UPCOMING_MOVIES_DATABASE = [
     posterUrl: "https://image.tmdb.org/t/p/w300/5Z4n0BOLN0RfyU3t9IZtwvGgYQP.jpg",
     isRevealed: false,
     overview: "평범했던 어느 오후, 한 고등학교에서 폭탄이 터졌다. 사건 이후 교실에 남겨진 것은 산산이 흩어진 기억과 끝내 풀리지 않는 소년의 죽음. \"왜 그랬대요?\" 저마다 다른 기억과 증언이 쌓일수록 사건의 진실은 점점 모호해지는데…"
+  },
+  {
+    id: "upcoming_20268588", title: "파더랜드", director: "파벨 파블리코프스키",
+    cast: ["산드라 휠러", "한스 지슬러"],
+    releaseDate: "2026-12-23", genre: ["드라마"],
+    openingSeats: "", openingDayScore: "", openingWeekScore: "",
+    finalScore: "", vodSales: "", svodOtt: "",
+    posterUrl: "https://image.tmdb.org/t/p/w300/rRf5c8zMvRjJpwCkvzOIC4tfRhB.jpg",
+    isRevealed: false,
+    overview: "노벨문학상을 수상한 대문호 토마스 만. 긴 망명 생활을 마치고, 양측 독일에서의 괴테상 수상을 위한 여정을 시작한다. 서쪽 프랑크푸르트에서 동쪽 바이마르까지 그의 딸 에리카 만과 함께. 그러나 뜻밖의 전언이 도착한 날, 두 사람의 여정은 걷잡을 수 없이 흔들리기 시작하는데... 16년 만의 귀향, 그곳은 여전히 집일까?"
+  },
+  {
+    id: "upcoming_20264944", title: "앵그리버드 3: 버드 아일랜드를 지켜라!", director: "존 라이스",
+    cast: ["제이슨 서디키스", "조시 게드", "에마 마이어스"],
+    releaseDate: "2026-12-24", genre: ["애니메이션"],
+    openingSeats: "", openingDayScore: "", openingWeekScore: "",
+    finalScore: "", vodSales: "", svodOtt: "",
+    posterUrl: "https://image.tmdb.org/t/p/w300/oXZy3zaifDN9x8Tl0qXNTTN7Uc5.jpg",
+    isRevealed: false,
+    overview: "눈코 뜰 ‘새’ 없는 역대급 미션! 버드 아일랜드를 지키기 위한 기상천외한 모험이 시작된다! 앵그리 히어로에서 삼남매의 아빠가 된 ‘레드’. 과학자 아내 ‘실버’가 꿈에 그리던 직장에 취직하자, ‘레드’는 난이도 최상급 육아 미션에 뛰어든다. 육아 퇴근?! 히어로 출근! 앵그리 패밀리, ‘새’상 구하기에 총출동! 하루도 조용할 ‘새’ 없던 어느 날, 정체불명의 지진이 버드 아일랜드를 뒤흔든다. 섬 전체가 무너질 수도 있다는 사실에 다시 히어로 본업으로 돌아온 ‘레드’. 이번엔 ‘실버’와 좌충우돌 삼남매까지, 온 가족이 함께 출동한다. 세상을 구하기 위한 초대형 미션에 뛰어든 앵그리 패밀리는 과연 버드 아일랜드를 무사히 지킬 수 있을까?"
+  },
+  {
+    id: "upcoming_20267725", title: "신병 더 무비: 군병원에 귀신이 산다", director: "민진기",
+    cast: ["김민호", "류경수", "유정연"],
+    releaseDate: "2026-12-30", genre: ["공포(호러)", "코미디"],
+    openingSeats: "", openingDayScore: "", openingWeekScore: "",
+    finalScore: "", vodSales: "", svodOtt: "",
+    posterUrl: "https://image.tmdb.org/t/p/w300/e3ILyJriYL2jYsrasMKJhGAolyJ.jpg",
+    isRevealed: false,
+    overview: "예상치 못한 사고로 달콤한 휴식을 꿈꾸며 군병원에 입원한 신병즈. 하지만 그들을 기다린 건 천국이 아닌, 또 다른 지옥이었다. 밤마다 벌어지는 기괴한 사건들과 정체를 알 수 없는 의문의 환자까지 설명할 수 없는 사건들에 휘말린 신병즈는 군병원이 숨기고 있던 비밀을 마주하게 되는데..."
+  },
+  {
+    id: "upcoming_20240822", title: "실연당한 사람들을 위한 일곱 시 조찬모임", director: "임선애",
+    cast: ["배수지", "이진욱", "유지태"],
+    releaseDate: "2026-12-30", genre: ["드라마"],
+    openingSeats: "", openingDayScore: "", openingWeekScore: "",
+    finalScore: "", vodSales: "", svodOtt: "",
+    posterUrl: "https://image.tmdb.org/t/p/w300/oujBpMDvIG1sF2kvtblSd0ds96S.jpg",
+    isRevealed: false,
+    overview: "레스토랑에 모인 사람들이 실연의 기념품을 서로 교환하며 각자의 사연을 털어놓고, 소통하고, 상처를 치유하면서 새로운 관계들을 만들어 나가는 과정을 그린다."
+  },
+  {
+    id: "upcoming_20268205", title: "뽀로로 극장판 하늘도시 대모험", director: "윤제완",
+    cast: ["이선", "김현지"],
+    releaseDate: "2027-01-01", genre: ["애니메이션"],
+    openingSeats: "", openingDayScore: "", openingWeekScore: "",
+    finalScore: "", vodSales: "", svodOtt: "",
+    posterUrl: "https://image.tmdb.org/t/p/w300/qoUCQHTo1QRU5JfKs2T9EdLQpJz.jpg",
+    isRevealed: false,
+    overview: "슈퍼스타 콘서트를 마치고 우주선을 타고 집으로 돌아가던 뽀로로와 친구들은 우연한 사고로 AI 하늘도시 엘리시온에 불시착하고 만다! 엘리시온의 시장 칼디아는 에디의 발명품을 눈여겨보고 도시를 더 완벽하게 지킬 새로운 장치를 만들어 달라고 부탁한다. 에디의 발명이 완성을 앞둔 그때, 수수께끼의 천재 발명가 폭시가 나타나 하늘도시를 위협하기 시작한다. 게다가 알 수 없는 힘에 마음을 빼앗긴 친구들은 급기야 뽀로로를 기억하지 못하는데… 과연 뽀로로와 친구들은 소중한 마음을 되찾고 위기에 처한 하늘도시를 구할 수 있을까?"
+  },
+  {
+    id: "upcoming_20268761", title: "와일드우드", director: "트래비스 나이트",
+    cast: [],
+    releaseDate: "2027-01-06", genre: ["애니메이션"],
+    openingSeats: "", openingDayScore: "", openingWeekScore: "",
+    finalScore: "", vodSales: "", svodOtt: "",
+    posterUrl: "https://image.tmdb.org/t/p/w300/31ZIoqUppTo6k0TVCxTJ5k701LU.jpg",
+    isRevealed: false,
+    overview: "어린 남동생이 까마귀 떼에게 납치되자, 당차고 고집 센 십 대 소녀 프루는 동생을 되찾기 위해 필사적인 구출 작전에 나선다. 그녀가 향한 곳은 오리건주 포틀랜드 너머에 숨겨진 금단의 숲, ‘와일드우드’. 이곳은 말을 하는 동물들과 무법자들, 신비로운 존재들이 살아가는 낯선 세계다. 프루는 어딘가 어설프지만 충직한 친구 커티스와 함께 숲속으로 들어가고, 동생을 찾아 헤매는 과정에서 서로 대립하는 여러 세력과 마주한다. 한편, 어린 아들을 잃은 슬픔과 집착에 사로잡힌 마녀 알렉산드라는 아들을 되찾기 위해 숲 전체를 위협하는 위험한 계획을 추진하고 있다. 점차 와일드우드의 운명을 둘러싼 거대한 갈등에 휘말린 프루와 커티스. 동생을 구하기 위한 여정은 숲의 미래를 지키기 위한 모험으로 확대되고, 프루는 그 과정에서 자신도 미처 알지 못했던 용기와 내면의 힘을 발견하게 된다. 소중한 가족과 위기에 처한 와일드우드를 지키기 위해, 프루는 자신의 모든 것을 건 선택을 해야 한다."
   },
 ];
 
