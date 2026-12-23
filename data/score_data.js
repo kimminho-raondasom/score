@@ -1,4 +1,4 @@
-// score 데이터베이스 — 자동 갱신 (2026-12-23 08:02 KST)
+// score 데이터베이스 — 자동 갱신 (2026-12-24 08:02 KST)
 // MOVIES_DATABASE + UPCOMING_MOVIES_DATABASE + FILMOGRAPHIES +
 // SCORE_QUIZ_POOL + AI_QUIZ_MOVIES + SAME_DAY_QUIZ
 
@@ -108,7 +108,7 @@ const MOVIES_DATABASE = [
     choseong: "ㅋㅋㄹㅌ ㅇㅌㅍㅇ",
     posterUrl: "https://image.tmdb.org/t/p/w300/aKApVX9hc5otPxa3Jbf27sW6tsi.jpg"
   },
-  // ── KOBIS 자동 수집 (2026-12-23 08:02 KST) ─────────────────────────────────────────
+  // ── KOBIS 자동 수집 (2026-12-24 08:02 KST) ─────────────────────────────────────────
   {
     id: "kobis_20242837", title: "\uc655\uacfc \uc0ac\ub294 \ub0a8\uc790", director: "\uc7a5\ud56d\uc900",
     cast: ["유해진", "박지훈", "유지태", "전미도", "김민"],
@@ -297,6 +297,17 @@ const MOVIES_DATABASE = [
     posterUrl: "https://image.tmdb.org/t/p/w300/uVJyWlSPCWftRUXRM6lxTqOzPY6.jpg"
   },
   {
+    id: "kobis_20250808", title: "\uc5b4\ubca4\uc838\uc2a4: \ub460\uc2a4\ub370\uc774", director: "\uc548\uc18c\ub2c8 \ub8e8\uc18c",
+    cast: ["로버트 다우니 주니어", "크리스 에반스", "크리스 헴스워스", "페드로 파스칼", "톰 히들스턴"],
+    releaseDate: "2026-12-16", genre: ["액션", "어드벤처", "SF"],
+    openingSeats: "71\ub9cc\uc11d \uc774\uc0c1", openingDayScore: "21\ub9cc\uba85 \uc774\uc0c1",
+    openingWeekScore: "101\ub9cc\uba85 \uc774\uc0c1", finalScore: "301~400\ub9cc\uba85",
+    vodSales: "\ucd94\uc815\uac12 \uc5c6\uc74c", svodOtt: "\uae30\ud0c0",
+    similarRefs: [], famousLines: [],
+    choseong: "\u3147\u3142\u3148\u3145 \u3137\u3145\u3137\u3147",
+    posterUrl: "https://image.tmdb.org/t/p/w300/mD8CgHNL2T3jRyUJcHnRqUCrW1l.jpg"
+  },
+  {
     id: "kobis_20244821", title: "\ubbf8\ud0a4 17", director: "\ubd09\uc900\ud638",
     cast: ["로버트 패틴슨", "나오미 애키", "스티븐 연", "토니 콜렛", "마크 러팔로"],
     releaseDate: "2025-02-28", genre: ["어드벤처", "SF", "드라마", "코미디"],
@@ -306,17 +317,6 @@ const MOVIES_DATABASE = [
     similarRefs: [], famousLines: [],
     choseong: "\u3141\u314b",
     posterUrl: "https://image.tmdb.org/t/p/w300/mH7QnJDxQibVZw0M66IBZbsw2O6.jpg"
-  },
-  {
-    id: "kobis_20250808", title: "\uc5b4\ubca4\uc838\uc2a4: \ub460\uc2a4\ub370\uc774", director: "\uc548\uc18c\ub2c8 \ub8e8\uc18c",
-    cast: ["로버트 다우니 주니어", "크리스 에반스", "크리스 헴스워스", "페드로 파스칼", "톰 히들스턴"],
-    releaseDate: "2026-12-16", genre: ["액션", "어드벤처", "SF"],
-    openingSeats: "71\ub9cc\uc11d \uc774\uc0c1", openingDayScore: "21\ub9cc\uba85 \uc774\uc0c1",
-    openingWeekScore: "101\ub9cc\uba85 \uc774\uc0c1", finalScore: "251~300\ub9cc\uba85",
-    vodSales: "\ucd94\uc815\uac12 \uc5c6\uc74c", svodOtt: "\uae30\ud0c0",
-    similarRefs: [], famousLines: [],
-    choseong: "\u3147\u3142\u3148\u3145 \u3137\u3145\u3137\u3147",
-    posterUrl: "https://image.tmdb.org/t/p/w300/mD8CgHNL2T3jRyUJcHnRqUCrW1l.jpg"
   },
   {
     id: "kobis_20259781", title: "\ud1a0\uc774 \uc2a4\ud1a0\ub9ac 5", director: "\uc564\ub4dc\ub958 \uc2a4\ud0e0\ud2bc",
