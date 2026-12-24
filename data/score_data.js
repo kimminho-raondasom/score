@@ -1,4 +1,4 @@
-// score 데이터베이스 — 자동 갱신 (2026-12-24 08:02 KST)
+// score 데이터베이스 — 자동 갱신 (2026-12-25 08:02 KST)
 // MOVIES_DATABASE + UPCOMING_MOVIES_DATABASE + FILMOGRAPHIES +
 // SCORE_QUIZ_POOL + AI_QUIZ_MOVIES + SAME_DAY_QUIZ
 
@@ -108,7 +108,7 @@ const MOVIES_DATABASE = [
     choseong: "ㅋㅋㄹㅌ ㅇㅌㅍㅇ",
     posterUrl: "https://image.tmdb.org/t/p/w300/aKApVX9hc5otPxa3Jbf27sW6tsi.jpg"
   },
-  // ── KOBIS 자동 수집 (2026-12-24 08:02 KST) ─────────────────────────────────────────
+  // ── KOBIS 자동 수집 (2026-12-25 08:02 KST) ─────────────────────────────────────────
   {
     id: "kobis_20242837", title: "\uc655\uacfc \uc0ac\ub294 \ub0a8\uc790", director: "\uc7a5\ud56d\uc900",
     cast: ["유해진", "박지훈", "유지태", "전미도", "김민"],
@@ -209,17 +209,6 @@ const MOVIES_DATABASE = [
     posterUrl: "https://image.tmdb.org/t/p/w300/bvVoP1t2gNvmE9ccSrqR1zcGHGM.jpg"
   },
   {
-    id: "kobis_20228796", title: "\ud558\uc5bc\ube48", director: "\uc6b0\ubbfc\ud638",
-    cast: ["현빈", "박정민", "조우진", "전여빈", "박훈"],
-    releaseDate: "2024-12-24", genre: ["드라마"],
-    openingSeats: "71\ub9cc\uc11d \uc774\uc0c1", openingDayScore: "21\ub9cc\uba85 \uc774\uc0c1",
-    openingWeekScore: "101\ub9cc\uba85 \uc774\uc0c1", finalScore: "401~500\ub9cc\uba85",
-    vodSales: "\ucd94\uc815\uac12 \uc5c6\uc74c", svodOtt: "\uae30\ud0c0",
-    similarRefs: [], famousLines: [],
-    choseong: "\u314e\u3147\u3142",
-    posterUrl: "https://image.tmdb.org/t/p/w300/xrqAcOddbmWfxDxuGHChR4QmscA.jpg"
-  },
-  {
     id: "kobis_20233219", title: "\ud638\ud504", director: "\ub098\ud64d\uc9c4",
     cast: ["황정민", "조인성", "정호연", "테일러 러셀", "카메론 브리튼"],
     releaseDate: "2026-07-15", genre: ["SF", "스릴러", "액션"],
@@ -286,17 +275,6 @@ const MOVIES_DATABASE = [
     posterUrl: "https://image.tmdb.org/t/p/w300/5TMyytCI5Pfc9c1eNsljiCdiB05.jpg"
   },
   {
-    id: "kobis_20254121", title: "\uc0b4\ubaa9\uc9c0", director: "\uc774\uc0c1\ubbfc",
-    cast: ["김혜윤", "이종원", "김준한", "김영성", "오동민"],
-    releaseDate: "2026-04-08", genre: ["공포(호러)", "스릴러"],
-    openingSeats: "71\ub9cc\uc11d \uc774\uc0c1", openingDayScore: "8~10\ub9cc\uba85",
-    openingWeekScore: "71~100\ub9cc\uba85", finalScore: "301~400\ub9cc\uba85",
-    vodSales: "\ucd94\uc815\uac12 \uc5c6\uc74c", svodOtt: "\uae30\ud0c0",
-    similarRefs: [], famousLines: [],
-    choseong: "\u3145\u3141\u3148",
-    posterUrl: "https://image.tmdb.org/t/p/w300/uVJyWlSPCWftRUXRM6lxTqOzPY6.jpg"
-  },
-  {
     id: "kobis_20250808", title: "\uc5b4\ubca4\uc838\uc2a4: \ub460\uc2a4\ub370\uc774", director: "\uc548\uc18c\ub2c8 \ub8e8\uc18c",
     cast: ["로버트 다우니 주니어", "크리스 에반스", "크리스 헴스워스", "페드로 파스칼", "톰 히들스턴"],
     releaseDate: "2026-12-16", genre: ["액션", "어드벤처", "SF"],
@@ -306,6 +284,17 @@ const MOVIES_DATABASE = [
     similarRefs: [], famousLines: [],
     choseong: "\u3147\u3142\u3148\u3145 \u3137\u3145\u3137\u3147",
     posterUrl: "https://image.tmdb.org/t/p/w300/mD8CgHNL2T3jRyUJcHnRqUCrW1l.jpg"
+  },
+  {
+    id: "kobis_20254121", title: "\uc0b4\ubaa9\uc9c0", director: "\uc774\uc0c1\ubbfc",
+    cast: ["김혜윤", "이종원", "김준한", "김영성", "오동민"],
+    releaseDate: "2026-04-08", genre: ["공포(호러)", "스릴러"],
+    openingSeats: "71\ub9cc\uc11d \uc774\uc0c1", openingDayScore: "8~10\ub9cc\uba85",
+    openingWeekScore: "71~100\ub9cc\uba85", finalScore: "301~400\ub9cc\uba85",
+    vodSales: "\ucd94\uc815\uac12 \uc5c6\uc74c", svodOtt: "\uae30\ud0c0",
+    similarRefs: [], famousLines: [],
+    choseong: "\u3145\u3141\u3148",
+    posterUrl: "https://image.tmdb.org/t/p/w300/uVJyWlSPCWftRUXRM6lxTqOzPY6.jpg"
   },
   {
     id: "kobis_20244821", title: "\ubbf8\ud0a4 17", director: "\ubd09\uc900\ud638",
@@ -328,6 +317,17 @@ const MOVIES_DATABASE = [
     similarRefs: [], famousLines: [],
     choseong: "\u314c\u3147 \u3145\u314c\u3139",
     posterUrl: "https://image.tmdb.org/t/p/w300/AqrJx3nVVMlKWXGaPIH32GzjEJA.jpg"
+  },
+  {
+    id: "kobis_20243561", title: "\uc5b4\uca54\uc218\uac00\uc5c6\ub2e4", director: "\ubc15\ucc2c\uc6b1",
+    cast: ["이병헌", "손예진", "박희순", "이성민", "염혜란"],
+    releaseDate: "2025-09-24", genre: ["스릴러", "코미디"],
+    openingSeats: "71\ub9cc\uc11d \uc774\uc0c1", openingDayScore: "21\ub9cc\uba85 \uc774\uc0c1",
+    openingWeekScore: "101\ub9cc\uba85 \uc774\uc0c1", finalScore: "251~300\ub9cc\uba85",
+    vodSales: "\ucd94\uc815\uac12 \uc5c6\uc74c", svodOtt: "\uae30\ud0c0",
+    similarRefs: [], famousLines: [],
+    choseong: "\u3147\u3149\u3145\u3131\u3147\u3137",
+    posterUrl: "https://image.tmdb.org/t/p/w300/9w7WGjQes0Cs0s4U3Qr09Tg1Sra.jpg"
   }
 ];
 
